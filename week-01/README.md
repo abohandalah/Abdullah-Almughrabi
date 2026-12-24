@@ -39,7 +39,7 @@ ROS 2 Jazzy Jalisco
 
 ![tree output](screenshots/tree.png)
 
-### 5. Self-validation checklist
+## Self-validation checklist
 - [x] ```tree ~/ros2_workspace``` shows ```src```, ```logs```, and ```config```, the file ```README.md```, and the file ```setup_notes.txt``` inside config.
 - [x] ```cat ~/ros2_workspace/README.md``` prints the four lines of step 2 exactly.
 - [x] ```cat ~/ros2_workspace/config/setup_notes.txt``` prints ```Configuration files will be placed here.```
